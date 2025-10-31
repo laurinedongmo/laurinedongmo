@@ -1,16 +1,41 @@
-## Hi there 👋
+## Salut 👋, je suis Laurie Dongmo Nguetsop !
 
-<!--
-**laurinedongmo/laurinedongmo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**🎯 Mon Parcours**
 
-Here are some ideas to get you started:
+Je suis une étudiante en **Master 1 (M1)** en **Systèmes Embarqués Intelligents** à l'Université de Douala. Je me spécialise dans la convergence entre le matériel (embarqué) et l'intelligence artificielle.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**💡 Mes Passions & Spécialisations**
+
+Mon intérêt principal se porte sur l'application de l'**Intelligence Artificielle (IA)**, du **Machine Learning (ML)** et du **Deep Learning (DL)** pour créer des solutions autonomes et intelligentes, notamment dans le domaine de la **Robotique**.
+
+---
+
+**🧠 Mes Réalisations Clés en IA**
+
+J'ai eu l'opportunité d'appliquer mes compétences en Machine Learning à des problématiques concrètes :
+
+1.  **Modèle de Prédiction pour l'Aide à la Décision (Entreprise Locale)**
+    * **Objectif :** Développer un modèle de régression/classification pour aider les décideurs à **prévoir la quantité de produit** à produire/stocker.
+    * **Caractéristiques utilisées :** Nom du produit, catégorie, année, mois, etc.
+    * **Impact :** Optimisation des stocks et amélioration de la planification stratégique.
+
+2.  **Systèmes de Détection Anti-Fraude et Anti-Plagiat (Domaine Éducatif)**
+    * **Objectif :** Concevoir des solutions pour garantir l'intégrité académique.
+    * **Focus :** **Détection de plagiat** (similitudes entre documents) et identification des **contenus générés par l'IA** .
+    * **Technologies :** Utilisation de techniques de Traitement Automatique du Langage Naturel (NLP).
+
+---
+
+**🛠️ Mes Compétences Techniques**
+
+| Domaine | Technologies/Langages |
+
+| **Data Science / IA** | Python (pour ML/DL), NumPy, Pandas |
+| **Développement Web** | HTML, CSS, JavaScript, React.js (Frontend), PHP, Laravel (Backend) |
+| **Programmation Générale**| Java |
+
+---
+**📫 Me Contacter**
+
+* **LinkedIn :** [www.linkedin.com/in/laurie-dongmo-7b1520349].
+* **Email Professionnel :** [dongmolaurie@gmail.com]
